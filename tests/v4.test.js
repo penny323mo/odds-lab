@@ -160,7 +160,15 @@ test('v4 Value Sanity: Hull City 1X2 @ 4.70 (Pinnacle 5.07) is NOT badged as 值
   if (hullFx && hullFx.macau?.odds_1x2) {
     const o1x2 = hullFx.macau.odds_1x2;
     assert.notEqual(o1x2.badge?.label, '值博', 'Hull City 1X2 must not be badged as 值博');
-    assert.equal(o1x2.badge?.label, '一般', 'Hull City 1X2 should be labeled 一般');
+    // The 一般 label is only pinned for the original Hull v Brentford pricing
+    // (Macau 4.70 vs Pinnacle 5.07). Any other Hull fixture can legitimately be
+    // 一般, 唔值博 or 數據不足 depending on its own odds.
+    const pinBook = (hullFx.booksList || []).find(b => b.key === 'pinnacle');
+    const sel = (o1x2.best_sel || '').toLowerCase();
+    const isOriginalPricing = o1x2[sel] === 4.70 && pinBook?.['1x2']?.[sel] === 5.07;
+    if (isOriginalPricing) {
+      assert.equal(o1x2.badge?.label, '一般', 'Hull City 1X2 should be labeled 一般');
+    }
   }
 });
 
