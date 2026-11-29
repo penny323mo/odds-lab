@@ -1,44 +1,44 @@
 [
   {
-    "ev_id": "2093930587812315138",
-    "kickoff": "2026-11-27 01:45:00",
-    "league": "UEL",
-    "home": "GNK Dinamo Zagreb",
-    "away": "Bayer 04 Leverkusen"
+    "ev_id": "2068079956091404289",
+    "kickoff": "2026-12-02 04:00:00",
+    "league": "E0",
+    "home": "Coventry City",
+    "away": "Ipswich Town"
   },
   {
-    "ev_id": "2093930588219162625",
-    "kickoff": "2026-11-27 01:45:00",
-    "league": "UEL",
-    "home": "Marseille",
-    "away": "Levski Sofia"
+    "ev_id": "2072430269258727426",
+    "kickoff": "2026-12-03 02:00:00",
+    "league": "SP1",
+    "home": "Real Sociedad",
+    "away": "Real Madrid"
   },
   {
-    "ev_id": "2093930590832214018",
-    "kickoff": "2026-11-27 04:00:00",
-    "league": "UEL",
-    "home": "Ferencvarosi TC",
-    "away": "NK Celje"
+    "ev_id": "2068079955621642241",
+    "kickoff": "2026-12-03 03:30:00",
+    "league": "E0",
+    "home": "Chelsea",
+    "away": "Crystal Palace"
   },
   {
-    "ev_id": "2093930591662686210",
-    "kickoff": "2026-11-27 04:00:00",
-    "league": "UEL",
-    "home": "Juventus",
-    "away": "Omonia Nicosia"
+    "ev_id": "2068079956565360642",
+    "kickoff": "2026-12-03 03:30:00",
+    "league": "E0",
+    "home": "Hull City",
+    "away": "Nottingham Forest"
   },
   {
-    "ev_id": "2093930593348796417",
-    "kickoff": "2026-11-27 04:00:00",
-    "league": "UEL",
-    "home": "Sparta Praha",
-    "away": "AZ Alkmaar"
+    "ev_id": "2068079957039316994",
+    "kickoff": "2026-12-03 03:30:00",
+    "league": "E0",
+    "home": "Liverpool",
+    "away": "Sunderland"
   },
   {
-    "ev_id": "2093930593764032514",
-    "kickoff": "2026-11-27 04:00:00",
-    "league": "UEL",
-    "home": "Sunderland",
-    "away": "Jagiellonia Bialystok"
+    "ev_id": "2068079957530050561",
+    "kickoff": "2026-12-03 03:30:00",
+    "league": "E0",
+    "home": "Manchester City",
+    "away": "Leeds Utd"
   }
 ]
