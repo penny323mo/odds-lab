@@ -1,15 +1,15 @@
 {
   "status": "warning",
-  "checked_at": "2026-12-04T07:38:59Z",
+  "checked_at": "2026-12-04T20:31:28Z",
   "issues": [
     "Missing Cantonese team names (1): Deportivo A Coruna"
   ],
   "sources": {
     "macau_slot": {
       "status": "healthy",
-      "last_fetch": "2026-12-04T07:38:59Z",
-      "events_count": 45,
-      "message": "Fetched 45 events"
+      "last_fetch": "2026-12-04T20:31:28Z",
+      "events_count": 44,
+      "message": "Fetched 44 events"
     },
     "the_odds_api": {
       "status": "healthy",
@@ -21,8 +21,8 @@
     },
     "football_data": {
       "status": "healthy",
-      "finished_matches_count": 2359,
-      "sharp_ah_count": 43
+      "finished_matches_count": 2360,
+      "sharp_ah_count": 164
     }
   }
 }
