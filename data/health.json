@@ -1,21 +1,21 @@
 {
   "status": "healthy",
-  "checked_at": "2026-12-05T20:07:38Z",
+  "checked_at": "2026-12-06T06:41:48Z",
   "issues": [],
   "sources": {
     "macau_slot": {
       "status": "healthy",
-      "last_fetch": "2026-12-05T20:07:38Z",
+      "last_fetch": "2026-12-06T06:41:48Z",
       "events_count": 28,
       "message": "Fetched 28 events"
     },
     "the_odds_api": {
       "status": "healthy",
-      "last_fetch": "2026-12-05T06:53:29Z",
-      "requests_remaining": 340,
-      "requests_used": 160,
-      "events_count": 146,
-      "message": "Successfully fetched 146 matches across 8 leagues"
+      "last_fetch": "2026-12-06T06:42:03Z",
+      "requests_remaining": 308,
+      "requests_used": 192,
+      "events_count": 125,
+      "message": "Successfully fetched 125 matches across 8 leagues"
     },
     "football_data": {
       "status": "healthy",
