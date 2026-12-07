@@ -1,23 +1,23 @@
 {
   "status": "warning",
-  "checked_at": "2026-12-06T20:07:06Z",
+  "checked_at": "2026-12-07T07:12:05Z",
   "issues": [
     "Missing Cantonese team names (1): LASK Linz"
   ],
   "sources": {
     "macau_slot": {
       "status": "healthy",
-      "last_fetch": "2026-12-06T20:07:06Z",
+      "last_fetch": "2026-12-07T07:12:05Z",
       "events_count": 21,
       "message": "Fetched 21 events"
     },
     "the_odds_api": {
       "status": "healthy",
-      "last_fetch": "2026-12-06T06:42:03Z",
-      "requests_remaining": 308,
-      "requests_used": 192,
-      "events_count": 125,
-      "message": "Successfully fetched 125 matches across 8 leagues"
+      "last_fetch": "2026-12-07T07:12:17Z",
+      "requests_remaining": 276,
+      "requests_used": 224,
+      "events_count": 144,
+      "message": "Successfully fetched 144 matches across 8 leagues"
     },
     "football_data": {
       "status": "healthy",

@@ -4097,7 +4097,7 @@
       "closing_consensus_fair": 1.72,
       "clv": 0.0,
       "clv_macau": 0.0,
-      "clv_consensus": 0.0,
+      "clv_consensus": 0.0523,
       "closing_frozen": false,
       "status": "pending",
       "score": null,
