@@ -5,5 +5,47 @@
     "league": "UCL",
     "home": "LASK Linz",
     "away": "Fenerbahce"
+  },
+  {
+    "ev_id": "2093930596511301633",
+    "kickoff": "2026-12-11 01:45:00",
+    "league": "UEL",
+    "home": "Jagiellonia Bialystok",
+    "away": "Crystal Palace"
+  },
+  {
+    "ev_id": "2093930597408882689",
+    "kickoff": "2026-12-11 01:45:00",
+    "league": "UEL",
+    "home": "Omonia Nicosia",
+    "away": "Celtic"
+  },
+  {
+    "ev_id": "2093930597861867522",
+    "kickoff": "2026-12-11 01:45:00",
+    "league": "UEL",
+    "home": "Rennes",
+    "away": "GNK Dinamo Zagreb"
+  },
+  {
+    "ev_id": "2093930604551782402",
+    "kickoff": "2026-12-11 04:00:00",
+    "league": "UEL",
+    "home": "Lech Poznan",
+    "away": "Ferencvarosi TC"
+  },
+  {
+    "ev_id": "2093930604983795713",
+    "kickoff": "2026-12-11 04:00:00",
+    "league": "UEL",
+    "home": "Levski Sofia",
+    "away": "Lillestrom"
+  },
+  {
+    "ev_id": "2093930606279835649",
+    "kickoff": "2026-12-11 04:00:00",
+    "league": "UEL",
+    "home": "Salzburg",
+    "away": "Sparta Praha"
   }
 ]
