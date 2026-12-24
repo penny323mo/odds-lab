@@ -196,16 +196,27 @@ test('Backtest function runs on a slice and returns finite numbers', () => {
 });
 
 test('Regression: half-life changes λ when anchored even without asOfDate', () => {
-  const d = require('../data/data.js');
-  const e0 = d.leagues['E0'];
-  const arsenal = e0.teams.find(t => t.name === 'Arsenal').id;
-  const coventry = e0.teams.find(t => t.name === 'Coventry').id;
+  // Fixed synthetic league (4 teams), so the check does not depend on live
+  // results: team 0 scores nothing in old matches and 4 per game recently, so
+  // a short half-life must rate it far higher than a long one. On live E0 data
+  // Arsenal's recent and long-run form converged and broke the data update.
+  const matches = [];
+  const old = ['2026-01-10', '2026-01-24', '2026-02-07', '2026-02-21'];
+  const recent = ['2026-05-02', '2026-05-09', '2026-05-16', '2026-05-23'];
+  for (const date of old) {
+    for (let opp = 1; opp < 4; opp++) matches.push([date, 0, opp, 0, 2, 0, 0, '2526']);
+    matches.push([date, 1, 2, 1, 1, 0, 0, '2526'], [date, 2, 3, 1, 1, 0, 0, '2526'], [date, 3, 1, 1, 1, 0, 0, '2526']);
+  }
+  for (const date of recent) {
+    for (let opp = 1; opp < 4; opp++) matches.push([date, 0, opp, 4, 0, 0, 0, '2526']);
+    matches.push([date, 1, 2, 1, 1, 0, 0, '2526'], [date, 2, 3, 1, 1, 0, 0, '2526'], [date, 3, 1, 1, 1, 0, 0, '2526']);
+  }
 
-  const m30 = model.fitDixonColes(e0.matches, e0.teams.length, { halfLifeDays: 30 });
-  const m180 = model.fitDixonColes(e0.matches, e0.teams.length, { halfLifeDays: 180 });
+  const m30 = model.fitDixonColes(matches, 4, { halfLifeDays: 30 });
+  const m180 = model.fitDixonColes(matches, 4, { halfLifeDays: 180 });
 
-  const p30 = m30.predict(arsenal, coventry);
-  const p180 = m180.predict(arsenal, coventry);
+  const p30 = m30.predict(0, 1);
+  const p180 = m180.predict(0, 1);
 
   assert.ok(
     Math.abs(p30.lambdaHome - p180.lambdaHome) > 0.05,
@@ -240,13 +251,11 @@ test('Regression: same-day or future matches (>= asOfDate) do not leak into walk
 });
 
 test('Regression: AH Kelly on line -2 @ 2.03 is 0 for Arsenal vs Coventry (EV <= 0)', () => {
-  const d = require('../data/data.js');
-  const e0 = d.leagues['E0'];
-  const arsenal = e0.teams.find(t => t.name === 'Arsenal').id;
-  const coventry = e0.teams.find(t => t.name === 'Coventry').id;
-
-  const m = model.fitDixonColes(e0.matches, e0.teams.length, { halfLifeDays: 180 });
-  const pred = m.predict(arsenal, coventry);
+  // Fixed Arsenal v Coventry expected goals (model fit on Dec 2026 data), so this
+  // checks the Kelly maths rather than whatever the model thinks after each
+  // weekend's results. Refitting on live data made the edge drift above 0 and
+  // broke the scheduled data update.
+  const pred = { lambdaHome: 2.505, lambdaAway: 0.673 };
   const matrix = model.calcScoreMatrix(pred.lambdaHome, pred.lambdaAway, -0.05, 10);
 
   // Line -2.0 at odds 2.03
