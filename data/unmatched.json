@@ -54,5 +54,12 @@
     "league": "E0",
     "home": "Bournemouth",
     "away": "Aston Villa"
+  },
+  {
+    "ev_id": "2068079985833213953",
+    "kickoff": "2027-01-03 22:00:00",
+    "league": "E0",
+    "home": "Chelsea",
+    "away": "Newcastle Utd"
   }
 ]

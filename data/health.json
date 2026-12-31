@@ -1,13 +1,13 @@
 {
   "status": "healthy",
-  "checked_at": "2026-12-31T05:40:21Z",
+  "checked_at": "2026-12-31T14:06:42Z",
   "issues": [],
   "sources": {
     "macau_slot": {
       "status": "healthy",
-      "last_fetch": "2026-12-31T05:40:21Z",
-      "events_count": 22,
-      "message": "Fetched 22 events"
+      "last_fetch": "2026-12-31T14:06:42Z",
+      "events_count": 28,
+      "message": "Fetched 28 events"
     },
     "the_odds_api": {
       "status": "warning",
@@ -19,7 +19,7 @@
     },
     "football_data": {
       "status": "healthy",
-      "finished_matches_count": 2506,
+      "finished_matches_count": 2516,
       "sharp_ah_count": 58
     }
   }
