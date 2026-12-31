@@ -1,9 +1,9 @@
 {
   "last_run_utc": "2026-12-14",
   "last_run_timestamp": "2026-12-14T07:31:38Z",
-  "requests_remaining": 56,
-  "requests_used": 444,
-  "status": "success",
-  "message": "Successfully fetched 145 matches across 8 leagues",
+  "requests_remaining": 24,
+  "requests_used": 476,
+  "status": "quota_low",
+  "message": "Remaining credits (24) below threshold (40)",
   "cached_events_count": 145
 }
