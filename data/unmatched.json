@@ -61,5 +61,19 @@
     "league": "E0",
     "home": "Chelsea",
     "away": "Newcastle Utd"
+  },
+  {
+    "ev_id": "2068079987250888706",
+    "kickoff": "2027-01-04 00:30:00",
+    "league": "E0",
+    "home": "Manchester City",
+    "away": "Tottenham Hotspur"
+  },
+  {
+    "ev_id": "2072430228234240001",
+    "kickoff": "2027-01-04 04:00:00",
+    "league": "SP1",
+    "home": "Celta Vigo",
+    "away": "Deportivo A Coruna"
   }
 ]
