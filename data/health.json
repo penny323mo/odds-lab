@@ -1,13 +1,13 @@
 {
   "status": "warning",
-  "checked_at": "2027-01-01T14:51:01Z",
+  "checked_at": "2027-01-01T23:24:38Z",
   "issues": [
     "Missing Cantonese team names (1): Deportivo A Coruna"
   ],
   "sources": {
     "macau_slot": {
       "status": "healthy",
-      "last_fetch": "2027-01-01T14:51:01Z",
+      "last_fetch": "2027-01-01T23:24:38Z",
       "events_count": 38,
       "message": "Fetched 38 events"
     },
